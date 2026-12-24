@@ -6,3 +6,5 @@ Friendly weekend walks for all abilities.
 
 - [River loop](routes/river-loop.md)
 - [Hill path](routes/hill-path.md)
+
+Signs repainted.
