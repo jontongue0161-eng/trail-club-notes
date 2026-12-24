@@ -1,0 +1,15 @@
+name: Reply to new issues
+on:
+  issues:
+    types: [opened]
+permissions:
+  issues: write
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh issue comment "$NUMBER" --repo "$REPO" --body "Thanks, we will reply soon."
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPO: ${{ github.repository }}
